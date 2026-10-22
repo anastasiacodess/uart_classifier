@@ -98,11 +98,3 @@ The model struggles most with parity errors vs valid frames (both have correct
 framing), which is expected and interesting to discuss.
 
 ---
-
-## CV project description
-
-> Developed a Python/PyTorch pipeline for UART signal fault detection using a
-> 1D Convolutional Neural Network. Generated synthetic datasets modelling
-> ATmega8515 USART parameters (2400 baud, even parity), applied full
-> preprocessing–training–evaluation cycle, and achieved ~74% test accuracy
-> across four frame-integrity classes.
